@@ -1,0 +1,74 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/RobotModel
+      Name: Robot
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/TF
+      Name: TF
+      Enabled: true
+      Marker Scale: 0.1
+      Show Names: false
+    - Class: rviz_default_plugins/Odometry
+      Name: Robot trajectory (Gazebo ground truth)
+      Enabled: true
+      Topic:
+        Value: /gazebo/odom_truth
+      Keep: 50
+      Position Tolerance: 0.01
+      Angle Tolerance: 0.1
+      Shape:
+        Value: Arrow
+        Shaft Length: 0.04
+        Shaft Radius: 0.004
+        Head Length: 0.02
+        Head Radius: 0.01
+        Color: 255; 140; 0
+    - Class: rviz_default_plugins/Image
+      Name: Kamera
+      Enabled: true
+      Topic:
+        Value: /avoider/debug_image
+      Reliability Policy: Best Effort
+    - Class: rviz_default_plugins/Image
+      Name: Capture kotak biru
+      Enabled: true
+      Topic:
+        Value: /avoider/capture/blue
+      Reliability Policy: Best Effort
+    - Class: rviz_default_plugins/Image
+      Name: Capture kotak hijau
+      Enabled: true
+      Topic:
+        Value: /avoider/capture/green
+      Reliability Policy: Best Effort
+  Global Options:
+    Fixed Frame: world
+    Frame Rate: 30
+    Background Color: 48; 48; 48
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Atas
+      Scale: 150
+      Target Frame: world
+      X: 1.5
+      Y: 1.5
+Window Geometry:
+  Displays:
+    collapsed: false
+  Height: 900
+  QMainWindow State: 000000ff00000000fd0000000100000003000005dc00000056fc0100000004fb0000000c004b0061006d0065007200610100000000000001be0000004100fffffffb0000002400430061007000740075007200650020006b006f00740061006b0020006200690072007501000001c4000001bd0000009500fffffffb0000002600430061007000740075007200650020006b006f00740061006b002000680069006a006100750100000387000001be0000009c00fffffffc0000054b000000910000007b00fffffffa000000010100000002fb000000100044006900730070006c0061007900730100000000ffffffff0000004300fffffffb0000000a005600690065007700730100000000ffffffff0000004100ffffff000005dc0000032800000004000000040000000800000008fc00000000
+  Width: 1500
